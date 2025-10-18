@@ -10,7 +10,6 @@ BIN_DIR = bin
 
 # メインクラス (パッケージ名 + クラス名)
 MAIN_CLASS = jlox.com.craftinginterpreters.lox.Lox
-
 # $(shell ...) はシェルコマンドを実行する関数
 # findコマンドで src 以下の .java ファイルをすべて探す
 SRCS = $(shell find $(SRC_DIR) -name *.java)
